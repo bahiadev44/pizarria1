@@ -23,8 +23,8 @@ export default function Loader() {
             transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
             className="flex flex-col items-center"
           >
-            <div className="w-16 h-16 rounded-full gold-gradient flex items-center justify-center mb-6 shadow-2xl shadow-gold/30">
-              <span className="font-playfair font-bold text-dark text-2xl">N</span>
+            <div className="w-16 h-16 rounded-full flex items-center justify-center mb-6 shadow-2xl shadow-gold/30">
+              <img src="/logo.png" alt="A Nordestina Logo" className="w-14 h-14 rounded-full object-cover" />
             </div>
             <p className="font-playfair text-beige-50 text-xl tracking-wide">A Nordestina</p>
             <p className="text-gold/70 text-[10px] uppercase tracking-[0.35em] mt-1">
